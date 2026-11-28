@@ -1,0 +1,93 @@
+[
+  
+  {
+    "id": "2",
+    "title": "ESPN",
+    "file": "http://167.249.23.102:8000/play/ESPN/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "3",
+    "title": "ESPN 4 HD",
+    "file": "http://167.249.23.102:8000/play/a08j/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "4",
+    "title": "ESPN 1 SUR/Liga",
+    "file": "http://167.249.23.102:8000/play/a0hy/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "5",
+    "title": "ESPN 2",
+    "file": "http://167.249.23.102:8000/play/ESPN2/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "6",
+    "title": "ESPN 2 HD",
+    "file": "http://167.249.23.102:8000/play/a0fp/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "7",
+    "title": "ESPN 2 SUR",
+    "file": "http://167.249.23.102:8000/play/a0hz/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "8",
+    "title": "ESPN 3",
+    "file": "http://167.249.23.102:8000/play/a09c/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "9",
+    "title": "ESPN 4",
+    "file": "http://167.249.23.102:8000/play/a09d/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "10",
+    "title": "ESPN 5",
+    "file": "http://167.249.23.102:8000/play/a0b5/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "11",
+    "title": "ESPN 5 HD",
+    "file": "http://167.249.23.102:8000/play/a0bi/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "12",
+    "title": "ESPN 6",
+    "file": "http://167.249.23.102:8000/play/a087/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "13",
+    "title": "ESPN USA",
+    "file": "http://167.249.23.102:8000/play/a0ht/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "14",
+    "title": "ESPN-3HD",
+    "file": "http://167.249.23.102:8000/play/ESPN-3HD/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "15",
+    "title": "ESPN-6HD",
+    "file": "http://167.249.23.102:8000/play/ESPN-6HD/index.m3u8",
+    "image": ""
+  },
+  {
+    "id": "16",
+    "title": "ESPN-HD",
+    "file": "http://167.249.23.102:8000/play/ESPN-HD/index.m3u8",
+    "image": ""
+  }
+]
