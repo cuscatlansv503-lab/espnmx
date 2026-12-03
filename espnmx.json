@@ -1,93 +1,866 @@
 [
-  
+  {
+    "id": "1",
+    "title": "3ABN",
+    "file": "http://45.5.118.139:8000/play/a04q/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a04q.png"
+  },
   {
     "id": "2",
-    "title": "ESPN",
-    "file": "http://167.249.23.102:8000/play/ESPN/index.m3u8",
-    "image": ""
+    "title": "A&E HD",
+    "file": "http://45.5.118.139:8000/play/a0gt/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gt.png"
   },
   {
     "id": "3",
-    "title": "ESPN 4 HD",
-    "file": "http://167.249.23.102:8000/play/a08j/index.m3u8",
-    "image": ""
+    "title": "A+ GUA",
+    "file": "http://45.5.118.139:8000/play/a07x/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a07x.png"
   },
   {
     "id": "4",
-    "title": "ESPN 1 SUR/Liga",
-    "file": "http://167.249.23.102:8000/play/a0hy/index.m3u8",
-    "image": ""
+    "title": "AZTECA 7",
+    "file": "http://45.5.118.139:8000/play/a05q/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05q.png"
   },
   {
     "id": "5",
-    "title": "ESPN 2",
-    "file": "http://167.249.23.102:8000/play/ESPN2/index.m3u8",
-    "image": ""
+    "title": "AZTECA UNO",
+    "file": "http://45.5.118.139:8000/play/a08h/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a08h.png"
   },
   {
     "id": "6",
-    "title": "ESPN 2 HD",
-    "file": "http://167.249.23.102:8000/play/a0fp/index.m3u8",
-    "image": ""
+    "title": "Adult Swim",
+    "file": "http://45.5.118.139:8000/play/a087/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a087.png"
   },
   {
     "id": "7",
-    "title": "ESPN 2 SUR",
-    "file": "http://167.249.23.102:8000/play/a0hz/index.m3u8",
-    "image": ""
+    "title": "Animal Planet HD",
+    "file": "http://45.5.118.139:8000/play/a07u/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a07u.png"
   },
   {
     "id": "8",
-    "title": "ESPN 3",
-    "file": "http://167.249.23.102:8000/play/a09c/index.m3u8",
-    "image": ""
+    "title": "Azteca Deportes",
+    "file": "http://45.5.118.139:8000/play/a07y/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a07y.png"
   },
   {
     "id": "9",
-    "title": "ESPN 4",
-    "file": "http://167.249.23.102:8000/play/a09d/index.m3u8",
-    "image": ""
+    "title": "BANDAMX",
+    "file": "http://45.5.118.139:8000/play/a05r/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05r.png"
   },
   {
     "id": "10",
-    "title": "ESPN 5",
-    "file": "http://167.249.23.102:8000/play/a0b5/index.m3u8",
-    "image": ""
+    "title": "CANAL LOCAL VMIX",
+    "file": "http://45.5.118.139:8000/play/a086/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a086.png"
   },
   {
     "id": "11",
-    "title": "ESPN 5 HD",
-    "file": "http://167.249.23.102:8000/play/a0bi/index.m3u8",
-    "image": ""
+    "title": "CARTOON NT HD",
+    "file": "http://45.5.118.139:8000/play/a0l0/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0l0.png"
   },
   {
     "id": "12",
-    "title": "ESPN 6",
-    "file": "http://167.249.23.102:8000/play/a087/index.m3u8",
-    "image": ""
+    "title": "CDN2- RD",
+    "file": "http://45.5.118.139:8000/play/a062/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a062.png"
   },
   {
     "id": "13",
-    "title": "ESPN USA",
-    "file": "http://167.249.23.102:8000/play/a0ht/index.m3u8",
-    "image": ""
+    "title": "CDN37 - RD",
+    "file": "http://45.5.118.139:8000/play/a08a/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a08a.png"
   },
   {
     "id": "14",
-    "title": "ESPN-3HD",
-    "file": "http://167.249.23.102:8000/play/ESPN-3HD/index.m3u8",
-    "image": ""
+    "title": "Canal 4 - ESA",
+    "file": "http://45.5.118.139:8000/play/a081/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a081.png"
   },
   {
     "id": "15",
-    "title": "ESPN-6HD",
-    "file": "http://167.249.23.102:8000/play/ESPN-6HD/index.m3u8",
-    "image": ""
+    "title": "Canal 7 HD CR",
+    "file": "http://45.5.118.139:8000/play/a08c/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a08c.png"
   },
   {
     "id": "16",
-    "title": "ESPN-HD",
-    "file": "http://167.249.23.102:8000/play/ESPN-HD/index.m3u8",
-    "image": ""
+    "title": "Canal Claro",
+    "file": "http://45.5.118.139:8000/play/a0fv/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0fv.png"
+  },
+  {
+    "id": "17",
+    "title": "Canal Claro HD",
+    "file": "http://45.5.118.139:8000/play/a07n/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a07n.png"
+  },
+  {
+    "id": "18",
+    "title": "Canal del Congreso",
+    "file": "http://45.5.118.139:8000/play/a06a/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a06a.png"
+  },
+  {
+    "id": "19",
+    "title": "Claro Sports 1 HD",
+    "file": "http://45.5.118.139:8000/play/a07l/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a07l.png"
+  },
+  {
+    "id": "20",
+    "title": "Claro Sports 2 HD",
+    "file": "http://45.5.118.139:8000/play/a07m/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a07m.png"
+  },
+  {
+    "id": "21",
+    "title": "Color Vision 9 - RD",
+    "file": "http://45.5.118.139:8000/play/a089/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a089.png"
+  },
+  {
+    "id": "22",
+    "title": "Concert Channel",
+    "file": "http://45.5.118.139:8000/play/a02r/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a02r.png"
+  },
+  {
+    "id": "23",
+    "title": "DISTRITO COMEDIA",
+    "file": "http://45.5.118.139:8000/play/a07i/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a07i.png"
+  },
+  {
+    "id": "24",
+    "title": "De Pelicula",
+    "file": "http://45.5.118.139:8000/play/a06i/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a06i.png"
+  },
+  {
+    "id": "25",
+    "title": "Deportes TVC - HND",
+    "file": "http://45.5.118.139:8000/play/a088/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a088.png"
+  },
+  {
+    "id": "26",
+    "title": "Discovery Kids",
+    "file": "http://45.5.118.139:8000/play/a07w/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a07w.png"
+  },
+  {
+    "id": "27",
+    "title": "ESPN  4 HD",
+    "file": "http://45.5.118.139:8000/play/a06s/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a06s.png"
+  },
+  {
+    "id": "28",
+    "title": "ESPN 2 HD",
+    "file": "http://45.5.118.139:8000/play/a06y/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a06y.png"
+  },
+  {
+    "id": "29",
+    "title": "ESPN 3 HD",
+    "file": "http://45.5.118.139:8000/play/a06w/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a06w.png"
+  },
+  {
+    "id": "30",
+    "title": "ESPN 5  HD",
+    "file": "http://45.5.118.139:8000/play/a06q/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a06q.png"
+  },
+  {
+    "id": "31",
+    "title": "ESPN HD",
+    "file": "http://45.5.118.139:8000/play/a06x/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a06x.png"
+  },
+  {
+    "id": "32",
+    "title": "EWTN",
+    "file": "http://45.5.118.139:8000/play/a05h/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05h.png"
+  },
+  {
+    "id": "33",
+    "title": "FOX GUA HD",
+    "file": "http://45.5.118.139:8000/play/a08i/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a08i.png"
+  },
+  {
+    "id": "34",
+    "title": "FOX SPORTS PREMIUM",
+    "file": "http://45.5.118.139:8000/play/a06z/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a06z.png"
+  },
+  {
+    "id": "35",
+    "title": "FUTV HD CR",
+    "file": "http://45.5.118.139:8000/play/a068/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a068.png"
+  },
+  {
+    "id": "36",
+    "title": "LAS ESTRELLAS",
+    "file": "http://45.5.118.139:8000/play/a05n/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05n.png"
+  },
+  {
+    "id": "37",
+    "title": "Latin America Sport",
+    "file": "http://45.5.118.139:8000/play/a05z/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05z.png"
+  },
+  {
+    "id": "38",
+    "title": "MARIAVISION",
+    "file": "http://45.5.118.139:8000/play/a08e/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a08e.png"
+  },
+  {
+    "id": "39",
+    "title": "Multicinema",
+    "file": "http://45.5.118.139:8000/play/a067/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a067.png"
+  },
+  {
+    "id": "40",
+    "title": "Multimedios",
+    "file": "http://45.5.118.139:8000/play/a06f/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a06f.png"
+  },
+  {
+    "id": "41",
+    "title": "OROMAR",
+    "file": "http://45.5.118.139:8000/play/a08g/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a08g.png"
+  },
+  {
+    "id": "42",
+    "title": "PMCS TOTONICAPAN",
+    "file": "http://45.5.118.139:8000/play/a06g/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a06g.png"
+  },
+  {
+    "id": "43",
+    "title": "Playboy",
+    "file": "http://45.5.118.139:8000/play/a02t/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a02t.png"
+  },
+  {
+    "id": "44",
+    "title": "RCN - GUA",
+    "file": "http://45.5.118.139:8000/play/a075/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a075.png"
+  },
+  {
+    "id": "45",
+    "title": "Russia Today",
+    "file": "http://45.5.118.139:8000/play/a08b/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a08b.png"
+  },
+  {
+    "id": "46",
+    "title": "SKY SPORT",
+    "file": "http://45.5.118.139:8000/play/a05s/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05s.png"
+  },
+  {
+    "id": "47",
+    "title": "Sony Movies HD",
+    "file": "http://45.5.118.139:8000/play/a04g/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a04g.png"
+  },
+  {
+    "id": "48",
+    "title": "Studio Universal",
+    "file": "http://45.5.118.139:8000/play/a07e/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a07e.png"
+  },
+  {
+    "id": "49",
+    "title": "Sun Channel",
+    "file": "http://45.5.118.139:8000/play/a066/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a066.png"
+  },
+  {
+    "id": "50",
+    "title": "TELEHIT",
+    "file": "http://45.5.118.139:8000/play/a07z/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a07z.png"
+  },
+  {
+    "id": "51",
+    "title": "TL NOVELAS",
+    "file": "http://45.5.118.139:8000/play/a05m/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05m.png"
+  },
+  {
+    "id": "52",
+    "title": "TN23 GT",
+    "file": "http://45.5.118.139:8000/play/a04b/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a04b.png"
+  },
+  {
+    "id": "53",
+    "title": "TNT Novelas",
+    "file": "http://45.5.118.139:8000/play/a05v/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05v.png"
+  },
+  {
+    "id": "54",
+    "title": "TUDN MX",
+    "file": "http://45.5.118.139:8000/play/a05p/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05p.png"
+  },
+  {
+    "id": "55",
+    "title": "TVE",
+    "file": "http://45.5.118.139:8000/play/a06c/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a06c.png"
+  },
+  {
+    "id": "56",
+    "title": "Tele Antillas - RD",
+    "file": "http://45.5.118.139:8000/play/a05f/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05f.png"
+  },
+  {
+    "id": "57",
+    "title": "TeleMicro - RD",
+    "file": "http://45.5.118.139:8000/play/a05j/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05j.png"
+  },
+  {
+    "id": "58",
+    "title": "Telesistema RD",
+    "file": "http://45.5.118.139:8000/play/a05g/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05g.png"
+  },
+  {
+    "id": "59",
+    "title": "Teleunion - RD",
+    "file": "http://45.5.118.139:8000/play/a05y/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05y.png"
+  },
+  {
+    "id": "60",
+    "title": "Teleuniverso - RD",
+    "file": "http://45.5.118.139:8000/play/a05x/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05x.png"
+  },
+  {
+    "id": "61",
+    "title": "Televida RD",
+    "file": "http://45.5.118.139:8000/play/a07p/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a07p.png"
+  },
+  {
+    "id": "62",
+    "title": "Tigo Sports HD",
+    "file": "http://45.5.118.139:8000/play/a02v/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a02v.png"
+  },
+  {
+    "id": "63",
+    "title": "Tru TV",
+    "file": "http://45.5.118.139:8000/play/a06e/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a06e.png"
+  },
+  {
+    "id": "64",
+    "title": "UNICABLE",
+    "file": "http://45.5.118.139:8000/play/a07o/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a07o.png"
+  },
+  {
+    "id": "65",
+    "title": "UNIVERSAL CINEMA ESTE HD",
+    "file": "http://45.5.118.139:8000/play/a069/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a069.png"
+  },
+  {
+    "id": "66",
+    "title": "VEA CANAL",
+    "file": "http://45.5.118.139:8000/play/a08d/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a08d.png"
+  },
+  {
+    "id": "67",
+    "title": "VENUS",
+    "file": "http://45.5.118.139:8000/play/a02u/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a02u.png"
+  },
+  {
+    "id": "68",
+    "title": "canal 27 guatemala",
+    "file": "http://45.5.118.139:8000/play/a04m/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a04m.png"
+  },
+  {
+    "id": "69",
+    "title": "canal 5MX",
+    "file": "http://45.5.118.139:8000/play/a05o/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a05o.png"
+  },
+  {
+    "id": "70",
+    "title": "Boomerang cartonito",
+    "file": "http://45.5.118.139:8000/play/a0g0/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0g0.png"
+  },
+  {
+    "id": "71",
+    "title": "Disney JR",
+    "file": "http://45.5.118.139:8000/play/a0g1/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0g1.png"
+  },
+  {
+    "id": "72",
+    "title": "SEMILLITAS",
+    "file": "http://45.5.118.139:8000/play/a0g3/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0g3.png"
+  },
+  {
+    "id": "73",
+    "title": "Nat Geo Kids",
+    "file": "http://45.5.118.139:8000/play/a0jl/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0jl.png"
+  },
+  {
+    "id": "74",
+    "title": "Disney",
+    "file": "http://45.5.118.139:8000/play/a0i8/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0i8.png"
+  },
+  {
+    "id": "75",
+    "title": "Canal 11 - GUA",
+    "file": "http://45.5.118.139:8000/play/a0jk/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0jk.png"
+  },
+  {
+    "id": "76",
+    "title": "Canal 13-GUA",
+    "file": "http://45.5.118.139:8000/play/a0jj/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0jj.png"
+  },
+  {
+    "id": "77",
+    "title": "Canal 3 - GUA",
+    "file": "http://45.5.118.139:8000/play/a0h5/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0h5.png"
+  },
+  {
+    "id": "78",
+    "title": "Canal 7 - GUA",
+    "file": "http://45.5.118.139:8000/play/a0h4/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0h4.png"
+  },
+  {
+    "id": "79",
+    "title": "Canal Antigua - GUA",
+    "file": "http://45.5.118.139:8000/play/a0h2/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0h2.png"
+  },
+  {
+    "id": "80",
+    "title": "Canal Azteca - GUA",
+    "file": "http://45.5.118.139:8000/play/a0h3/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0h3.png"
+  },
+  {
+    "id": "81",
+    "title": "Canal Guatevision - GUA",
+    "file": "http://45.5.118.139:8000/play/a0fw/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0fw.png"
+  },
+  {
+    "id": "82",
+    "title": "Exa TV",
+    "file": "http://45.5.118.139:8000/play/a0hk/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0hk.png"
+  },
+  {
+    "id": "83",
+    "title": "La voz de Maria",
+    "file": "http://45.5.118.139:8000/play/a0id/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0id.png"
+  },
+  {
+    "id": "84",
+    "title": "RHEMA TV",
+    "file": "http://45.5.118.139:8000/play/a0iw/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0iw.png"
+  },
+  {
+    "id": "85",
+    "title": "Sembrador",
+    "file": "http://45.5.118.139:8000/play/a0k0/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0k0.png"
+  },
+  {
+    "id": "86",
+    "title": "TBN Enlace",
+    "file": "http://45.5.118.139:8000/play/a0gj/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gj.png"
+  },
+  {
+    "id": "87",
+    "title": "ESPN 6 HD",
+    "file": "http://45.5.118.139:8000/play/a0kj/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0kj.png"
+  },
+  {
+    "id": "88",
+    "title": "Golf Channel HD",
+    "file": "http://45.5.118.139:8000/play/a0h1/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0h1.png"
+  },
+  {
+    "id": "89",
+    "title": "AMC HD",
+    "file": "http://45.5.118.139:8000/play/a0gu/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gu.png"
+  },
+  {
+    "id": "90",
+    "title": "AXN HD",
+    "file": "http://45.5.118.139:8000/play/a0iy/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0iy.png"
+  },
+  {
+    "id": "91",
+    "title": "AZ click HD",
+    "file": "http://45.5.118.139:8000/play/a0gz/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gz.png"
+  },
+  {
+    "id": "92",
+    "title": "Azcorazon",
+    "file": "http://45.5.118.139:8000/play/a0g6/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0g6.png"
+  },
+  {
+    "id": "93",
+    "title": "Azmundo",
+    "file": "http://45.5.118.139:8000/play/a0h8/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0h8.png"
+  },
+  {
+    "id": "94",
+    "title": "Cine Latino",
+    "file": "http://45.5.118.139:8000/play/a0ik/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0ik.png"
+  },
+  {
+    "id": "95",
+    "title": "CINECANAL HD",
+    "file": "http://45.5.118.139:8000/play/a0hq/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0hq.png"
+  },
+  {
+    "id": "96",
+    "title": "CineMax",
+    "file": "http://45.5.118.139:8000/play/a0il/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0il.png"
+  },
+  {
+    "id": "97",
+    "title": "CNN Español",
+    "file": "http://45.5.118.139:8000/play/a0gi/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gi.png"
+  },
+  {
+    "id": "98",
+    "title": "DHE HD",
+    "file": "http://45.5.118.139:8000/play/a0gy/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gy.png"
+  },
+  {
+    "id": "99",
+    "title": "Discovery Channel HD",
+    "file": "http://45.5.118.139:8000/play/a0kn/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0kn.png"
+  },
+  {
+    "id": "100",
+    "title": "Discovery ID HD",
+    "file": "http://45.5.118.139:8000/play/a0ks/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0ks.png"
+  },
+  {
+    "id": "101",
+    "title": "DISCOVERY THEATHER HD",
+    "file": "http://45.5.118.139:8000/play/a0hv/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0hv.png"
+  },
+  {
+    "id": "102",
+    "title": "Discovery Turbo",
+    "file": "http://45.5.118.139:8000/play/a0ia/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0ia.png"
+  },
+  {
+    "id": "103",
+    "title": "Discovery World HD",
+    "file": "http://45.5.118.139:8000/play/a0kp/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0kp.png"
+  },
+  {
+    "id": "104",
+    "title": "E! Entertairment HD",
+    "file": "http://45.5.118.139:8000/play/a0gr/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gr.png"
+  },
+  {
+    "id": "105",
+    "title": "EURO Channel",
+    "file": "http://45.5.118.139:8000/play/a00x/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a00x.png"
+  },
+  {
+    "id": "106",
+    "title": "Europa HD",
+    "file": "http://45.5.118.139:8000/play/a00u/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a00u.png"
+  },
+  {
+    "id": "107",
+    "title": "Film & arts HD",
+    "file": "http://45.5.118.139:8000/play/a0gs/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gs.png"
+  },
+  {
+    "id": "108",
+    "title": "FX HD",
+    "file": "http://45.5.118.139:8000/play/a0gw/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gw.png"
+  },
+  {
+    "id": "109",
+    "title": "FX Movies HD",
+    "file": "http://45.5.118.139:8000/play/a0gx/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gx.png"
+  },
+  {
+    "id": "110",
+    "title": "Golden",
+    "file": "http://45.5.118.139:8000/play/a0jv/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0jv.png"
+  },
+  {
+    "id": "111",
+    "title": "HBO Family HD",
+    "file": "http://45.5.118.139:8000/play/a0l5/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0l5.png"
+  },
+  {
+    "id": "112",
+    "title": "HBO HD",
+    "file": "http://45.5.118.139:8000/play/a0l2/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0l2.png"
+  },
+  {
+    "id": "113",
+    "title": "HBO Plus HD",
+    "file": "http://45.5.118.139:8000/play/a0l4/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0l4.png"
+  },
+  {
+    "id": "114",
+    "title": "HBO XTREME HD",
+    "file": "http://45.5.118.139:8000/play/a0l6/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0l6.png"
+  },
+  {
+    "id": "115",
+    "title": "HBO2 HD",
+    "file": "http://45.5.118.139:8000/play/a00c/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a00c.png"
+  },
+  {
+    "id": "116",
+    "title": "History 2",
+    "file": "http://45.5.118.139:8000/play/a0jp/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0jp.png"
+  },
+  {
+    "id": "117",
+    "title": "History Channel HD",
+    "file": "http://45.5.118.139:8000/play/a0gk/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gk.png"
+  },
+  {
+    "id": "118",
+    "title": "HOLA! TV HD",
+    "file": "http://45.5.118.139:8000/play/a0hx/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0hx.png"
+  },
+  {
+    "id": "119",
+    "title": "Home & Health HD",
+    "file": "http://45.5.118.139:8000/play/a0hw/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0hw.png"
+  },
+  {
+    "id": "120",
+    "title": "LIFE TIME",
+    "file": "http://45.5.118.139:8000/play/a0gb/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gb.png"
+  },
+  {
+    "id": "121",
+    "title": "Multipremier",
+    "file": "http://45.5.118.139:8000/play/a0ij/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0ij.png"
+  },
+  {
+    "id": "122",
+    "title": "Nat Geo HD",
+    "file": "http://45.5.118.139:8000/play/a0kk/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0kk.png"
+  },
+  {
+    "id": "123",
+    "title": "Pasiones HD",
+    "file": "http://45.5.118.139:8000/play/a0kq/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0kq.png"
+  },
+  {
+    "id": "124",
+    "title": "RCN Novelas",
+    "file": "http://45.5.118.139:8000/play/a0jn/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0jn.png"
+  },
+  {
+    "id": "125",
+    "title": "SONY HD",
+    "file": "http://45.5.118.139:8000/play/a0hp/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0hp.png"
+  },
+  {
+    "id": "126",
+    "title": "SPACE HD",
+    "file": "http://45.5.118.139:8000/play/a0iz/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0iz.png"
+  },
+  {
+    "id": "127",
+    "title": "UNIVERSAL REALITY HD",
+    "file": "http://45.5.118.139:8000/play/a0i3/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0i3.png"
+  },
+  {
+    "id": "128",
+    "title": "STAR CHANNEL HD",
+    "file": "http://45.5.118.139:8000/play/a0hn/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0hn.png"
+  },
+  {
+    "id": "129",
+    "title": "UNIVERSAL COMEDY HD",
+    "file": "http://45.5.118.139:8000/play/a0i5/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0i5.png"
+  },
+  {
+    "id": "130",
+    "title": "UNIVERSAL CINEMA HD",
+    "file": "http://45.5.118.139:8000/play/a0kt/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0kt.png"
+  },
+  {
+    "id": "131",
+    "title": "UNIVERSAL CRIME HD",
+    "file": "http://45.5.118.139:8000/play/a0i4/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0i4.png"
+  },
+  {
+    "id": "132",
+    "title": "UNIVERSAL PREMIERE O HD",
+    "file": "http://45.5.118.139:8000/play/a0i2/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0i2.png"
+  },
+  {
+    "id": "133",
+    "title": "STAR LIFE",
+    "file": "http://45.5.118.139:8000/play/a0g4/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0g4.png"
+  },
+  {
+    "id": "134",
+    "title": "UNIVERSAL PREMIERE HD",
+    "file": "http://45.5.118.139:8000/play/a0i1/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0i1.png"
+  },
+  {
+    "id": "135",
+    "title": "Star TVE HD",
+    "file": "http://45.5.118.139:8000/play/a0h0/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0h0.png"
+  },
+  {
+    "id": "136",
+    "title": "TBS",
+    "file": "http://45.5.118.139:8000/play/a0g9/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0g9.png"
+  },
+  {
+    "id": "137",
+    "title": "TCM",
+    "file": "http://45.5.118.139:8000/play/a0jw/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0jw.png"
+  },
+  {
+    "id": "138",
+    "title": "Telemundo HD",
+    "file": "http://45.5.118.139:8000/play/a0gv/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0gv.png"
+  },
+  {
+    "id": "139",
+    "title": "TLC",
+    "file": "http://45.5.118.139:8000/play/a0hh/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0hh.png"
+  },
+  {
+    "id": "140",
+    "title": "TNT HD",
+    "file": "http://45.5.118.139:8000/play/a0hu/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0hu.png"
+  },
+  {
+    "id": "141",
+    "title": "TNT Series HD",
+    "file": "http://45.5.118.139:8000/play/a0km/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0km.png"
+  },
+  {
+    "id": "142",
+    "title": "Universal",
+    "file": "http://45.5.118.139:8000/play/a0ih/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0ih.png"
+  },
+  {
+    "id": "143",
+    "title": "Univision HD",
+    "file": "http://45.5.118.139:8000/play/a0kr/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0kr.png"
+  },
+  {
+    "id": "144",
+    "title": "WARNER HD",
+    "file": "http://45.5.118.139:8000/play/a0ho/index.m3u8",
+    "image": "http://45.5.118.139:8000/playlist/tvg-logo/a0ho.png"
   }
 ]
